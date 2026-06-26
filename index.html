@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Declaração de Amor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="love-scene">
+        <section class="card" aria-labelledby="titulo">
+            <span class="eyebrow">Uma mensagem só nossa</span>
+
+            <div class="heart" aria-hidden="true">❤️</div>
+
+            <h1 id="titulo">Para o amor da minha vida</h1>
+
+            <p id="message" class="message" aria-live="polite"></p>
+
+            <button id="revealButton" class="reveal-button" type="button">
+                Revelar minha surpresa
+            </button>
+            <p id="musicStatus" class="music-status" aria-live="polite"></p>
+
+            <audio id="loveSong" preload="auto" loop hidden>
+                <source src="a-melhor-parte-de-mim.mp3" type="audio/mpeg">
+            </audio>
+            <p id="musicHint" class="music-hint" hidden>
+                Se a música não começar sozinha, toque novamente em “Mensagem revelada”.
+            </p>
+
+            <div id="surpresa" class="surpresa" hidden tabindex="-1">
+                <span class="small-heart" aria-hidden="true">♥</span>
+                <h2>Meu Amor</h2>
+
+                <p>
+                    Eu sei que existem dias em que tudo pesa mais do que deveria. Mesmo nesses dias,
+                    quero que você se lembre de uma coisa: você não está sozinha. Eu estou aqui,
+                    com paciência, carinho e amor por você.
+                </p>
+
+                <p>
+                    Desde que você entrou na minha vida, tudo ficou mais bonito. Seu sorriso ilumina
+                    meus dias, seu abraço me traz paz e cada lembrança nossa é uma prova de que ainda
+                    existem momentos bons esperando por nós.
+                </p>
+
+                <blockquote class="promise">
+                    “Quando tudo acabar, eu vou estar aqui.”
+                </blockquote>
+
+                <div class="memories" aria-label="Nossas fotos e vídeos">
+                    <figure class="featured-memory">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.14 (1).jpeg" alt="Uma lembrança especial nossa">
+                        <figcaption>Olha quantos motivos bonitos a gente já viveu.</figcaption>
+                    </figure>
+
+                    <div class="photo-grid">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.14.jpeg" alt="Nossa foto juntos">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.14 (1).jpeg" alt="Momento feliz nosso">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.14 (2).jpeg" alt="Lembrança do nosso amor">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.15.jpeg" alt="Mais uma memória nossa">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.16.jpeg" alt="Foto de um momento especial">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.16 (1).jpeg" alt="Nossa lembrança">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.16 (2).jpeg" alt="Registro de carinho">
+                        <img src="WhatsApp Image 2026-06-26 at 15.23.18.jpeg" alt="Momento nosso para guardar">
+                    </div>
+
+                    <div class="video-grid" aria-label="Nossos vídeos sem áudio">
+                        <video src="WhatsApp Video 2026-06-26 at 15.23.15.mp4" muted loop playsinline preload="metadata"></video>
+                        <video src="WhatsApp Video 2026-06-26 at 15.23.16.mp4" muted loop playsinline preload="metadata"></video>
+                    </div>
+                </div>
+
+                <p>
+                    Obrigado por existir, por confiar em mim e por me permitir cuidar de você do meu jeito.
+                    Eu quero caminhar ao seu lado nos dias leves e também nos dias difíceis.
+                </p>
+
+                <strong>Eu te amo infinitamente. Você é muito importante para mim.</strong>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
